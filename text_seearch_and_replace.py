@@ -12,8 +12,10 @@ with open(file_path, 'r',) as input_file:
 
 with open('filtered_content.txt', 'w') as output_file:
   for word in content.split():
-    if len(word) == 4:
+    if len(word) == 4 and not word[-1] == '.':
        output_file.write(word[0] + '***' + ' ')
+    elif len(word) == 5 and  word[-1] == '.':
+      output_file.write(word[0] + '***' + '. ')
     else:
        output_file.write(word + ' ')
 
