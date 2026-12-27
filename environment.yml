@@ -131,6 +131,7 @@ dependencies:
       - charset-normalizer==3.5.3
       - idna==3.22
       - requests==2.34.2
+      - scipy==1.18.1
       - soupsieve==4.1.6
       - urllib3==2.8.1
 prefix: /opt/miniconda3/envs/mne_env
